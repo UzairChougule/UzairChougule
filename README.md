@@ -1,30 +1,22 @@
-# Uzair Chougule | AI/ML Engineer 🚀
+# Hi, I'm Uzair Chougule 👋
 
-[cite_start]Computer Science Engineering student specializing in **Artificial Intelligence and Machine Learning** at Anjuman-I-Islam's Kalsekar Technical Campus[cite: 42, 43]. [cite_start]Focused on building secure, innovative solutions combining **machine learning** and **blockchain** technologies[cite: 6, 21].
+I am a **Computer Science Engineering student specializing in AI & ML**. My focus is on leveraging **machine learning** and **blockchain** technologies to build innovative, secure solutions.
 
----
+## 🤖 AI & ML Projects
 
-## 🏆 Standout Project: Wichain
+* **Wichain (Cybersecurity Solution)**
+    * **2nd Runner-Up at SAKEC CREATHON**.
+    * Designed to combat data theft from public Wi-Fi networks.
+    * Trains an **ML model** on real-world network data collected from high-traffic zones in Mumbai (Dadar, Thane, CSMT).
+    * Uses **Blockchain** to create secure, immutable records of detected Wi-Fi spoofing attacks.
 
-[cite_start]**2nd Runner-Up - SAKEC CREATHON Hackathon** [cite: 19]
+## 🛠 Technical Skills
 
-[cite_start]A pioneering cybersecurity solution combatting data theft on public Wi-Fi networks[cite: 20].
-
-* [cite_start]**Machine Learning**: Trained an ML model on real-world network data from Mumbai high-traffic zones (Dadar, Thane, CSMT) to detect malicious spoofing attacks[cite: 27].
-* [cite_start]**Blockchain Security**: Utilized blockchain for secure, immutable records of detected attacks[cite: 21].
-* [cite_start]**Technologies**: Python, Machine Learning, Blockchain[cite: 28].
-
----
-
-## 🛠 Technical Expertise
-
-* [cite_start]**Data & AI**: Machine Learning, Blockchain Concepts [cite: 16]
-* [cite_start]**Languages**: Python, JavaScript [cite: 10]
-
----
+* **Data & AI:** Machine Learning, Blockchain Concepts
+* **Languages:** Python, JavaScript
 
 ## 🎓 Education
 
-* [cite_start]**Bachelor of Engineering in Computer Science (AI & ML)** [cite: 42]
-* [cite_start]*Anjuman-I-Islam's Kalsekar Technical Campus (AIKTC), Mumbai* [cite: 43]
-* [cite_start]*Expected Graduation: May 2027* [cite: 44]
+* **Bachelor of Engineering in Computer Science (AI & ML)**
+* Anjuman-I-Islam's Kalsekar Technical Campus (AIKTC), Mumbai
+* *Expected Graduation: May 2027*
